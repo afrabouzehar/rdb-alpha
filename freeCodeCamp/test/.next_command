@@ -299,3 +299,4 @@ mv fonts/CodeAlly.svg client/assets/icons
 mv CodeAlly.svg client/assets/icons
 ls --color=auto
 find
+mv CodeRoad.svg client/assets/icons

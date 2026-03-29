@@ -190,3 +190,4 @@ touch index.ks
 ls --color=auto
 mv index.ks index.js
 touch .gitignore
+ls --color=auto

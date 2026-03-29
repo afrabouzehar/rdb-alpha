@@ -185,3 +185,7 @@ touch index.html
 touch style.css
 mv style.css styles.css
 ls --color=auto
+__vsc_prompt_cmd_original
+touch index.ks
+ls --color=auto
+mv index.ks index.js

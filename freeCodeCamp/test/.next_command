@@ -191,3 +191,5 @@ ls --color=auto
 mv index.ks index.js
 touch .gitignore
 ls --color=auto
+ls --color=auto -a
+ls --color=auto --help

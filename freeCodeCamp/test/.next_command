@@ -274,3 +274,4 @@ cd ../../../website
 cd ../../..
 cs images
 cd images
+ls --color=auto

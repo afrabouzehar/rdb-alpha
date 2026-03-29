@@ -64,3 +64,5 @@ ls --color=auto
 more README.md
 more README.md
 ls --color=auto
+more license
+more LICENSE-MIT

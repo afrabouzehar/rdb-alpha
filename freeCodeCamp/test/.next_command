@@ -221,3 +221,7 @@ rm background.jpg
 ls --color=auto
 cp header.png imges
 cp header.png images
+ls --color=auto
+rm imges
+ls --color=auto
+cp footer.jpeg images

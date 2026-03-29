@@ -258,3 +258,4 @@ find client
 --help
 ls --color=auto --help
 find --help
+find -name index.html

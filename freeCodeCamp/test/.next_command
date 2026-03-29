@@ -323,3 +323,4 @@ mkdir fonts
 touch fonts/mm.txt
 rmdir -r fonts
 rm -r fonts
+ls --color=auto

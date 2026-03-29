@@ -319,3 +319,7 @@ rm fonts/lato.ttf fonts/menlo.otf
 rm fonts/roboto.woff
 rmdir fonts
 rm --help
+mkdir fonts
+touch fonts/mm.txt
+rmdir -r fonts
+rm -r fonts

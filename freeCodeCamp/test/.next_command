@@ -219,3 +219,5 @@ ls --color=auto
 rm images
 rm background.jpg
 ls --color=auto
+cp header.png imges
+cp header.png images

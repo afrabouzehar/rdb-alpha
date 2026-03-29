@@ -166,3 +166,4 @@ cd node_modules
 cd has
 clear
 ls --color=auto
+cd src

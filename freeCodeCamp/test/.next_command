@@ -339,3 +339,5 @@ echo for the freeCodeCamp bash lessons >> README.md
 more README.md
 ls --color=auto
 cd ..
+__vsc_prompt_cmd_original
+ls --color=auto

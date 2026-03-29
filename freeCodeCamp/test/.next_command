@@ -304,3 +304,6 @@ mv freeCodeCamp.svg client/assets/icons
 find
 mkdir client/assets/fontd
 mkdir client/assets/fonts
+mv fonts/roboto.woff client/assets/fonts
+touch client/assets/fonts/robot-bold.woff
+touch client/assets/fonts/roboto-bold.woff

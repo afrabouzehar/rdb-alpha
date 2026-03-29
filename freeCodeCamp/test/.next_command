@@ -272,3 +272,5 @@ touch background.jpg
 pwd
 cd ../../../website
 cd ../../..
+cs images
+cd images
